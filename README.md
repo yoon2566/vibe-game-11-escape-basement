@@ -2,7 +2,7 @@
 
 방마다 적을 물리쳐 문을 열고 지하실을 벗어나는 게임입니다. AI 코딩 도구로 만들고 고친 방 탐험 슈팅 예시입니다.
 
-- 바로 하기: https://vibe-game-gallery.yoon2566.workers.dev/game-11
+- 바로 하기: https://yoon2566.github.io/vibe-game-11-escape-basement/
 - 조작: WASD 이동 / 방향키 사격 / E 상호작용 / Tab 지도
 - 살펴볼 점: 방 단위 진행과 보스전
 
